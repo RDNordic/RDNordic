@@ -1,38 +1,50 @@
-# What's up, my name is Andrew.
+# Hey, I'm Andrew.
 
-I'm a Norwegian / Scottish guy based in Norway. I recon I spend an unreasonable amount of time messing around with AI, privacy, ethics, IPR etc, but the thing that really gets my goat, is that whilst privacy is recognized as a fundamental human right (Article 12 of the Universal Declaration of Human Rights, Article 17 of the International Covenant on Civil and Political Rights), is is, for the most part, NOT.. in principle or practice.. I run a small company, **R&D Nordic**, and work at a Norwegian University as an R&D advisor. Outside of my public sector work, I am interesting in studying privacy behaviour, both from a consumer and an organisational perspective.
+I'm a Norwegian/Scottish bloke living in Norway. I reckon I spend an unreasonable amount of time messing around with AI, privacy, ethics, intellectual property rights (IPR), and whatever new technology or workflow has appeared in the last five minutes.
 
-The sort of stuff I'm interested in:
+One thing that really gets my goat is **privacy**. It's recognised as a fundamental human right ([Article 12, UDHR](https://www.un.org/en/about-us/universal-declaration-of-human-rights) and [Article 17, ICCPR](https://www.ohchr.org/en/instruments-mechanisms/instruments/international-covenant-civil-and-political-rights)), yet somehow we've ended up in a world where protecting it feels like a full-time job. A fundamental right in theory, but often treated as an optional extra in practice.
 
-* building useful AI systems and workflows - a process that changes every 5 minutes..
-* figuring out how AI actually changes the way people work, from a behavioural analysis perspective.
-* GDPR, privacy and responsible AI, an absolute governance nightmare..
-* local and privacy-friendly AI setups; who doesn't love offline.
-* agents, retrieval, automation and coding workflows; feed it context and you shall receive.
-* research, grants and overambitious project ideas; the bigger and crazier the better.
-* behavioural science and why perfectly sensible policies achieve absolutely nothing; in fact I kind of hate strategy documents and policies but we do sort of need them, right?
+I run a small consultancy, **[R&D Nordic](https://rdnordic.com)**, and work as an R&D advisor at a Norwegian university. Outside my public-sector work, I'm particularly interested in studying privacy, AI adoption and organisational behaviour, both from the consumer's perspective and from inside organisations.
 
-In any case. I care more about **what actually works** than what an organisation says it does. I like organisational behavioural management and performance management, which gives you the tools to operationalise, measure and improve behaviour.
+This is my personal GitHub, though. Mostly a collection of experiments, ideas, half-finished projects and the occasional thing that actually works.
+
+### Things that keep me occupied
+
+- **AI systems and workflows:** Building useful things with technology that seems to reinvent itself every five minutes. Just when you think you've figured something out...
+- **AI and human behaviour:** What actually happens when people start using AI? How does it change the way we think, work, make decisions and solve problems?
+- **GDPR, privacy and responsible AI:** A fascinating, occasionally infuriating governance nightmare. I'm particularly interested in the gap between regulatory intentions and reality.
+- **Local and privacy-friendly AI:** Open-weight models, offline setups and generally trying to do useful things without sending every last bit of data to somebody else's server.
+- **Agents, RAG, automation and coding:** Give a system the right tools, context and instructions and see what happens. Sometimes magic, sometimes absolute nonsense.
+- **Research, grants and overambitious ideas:** I have a soft spot for unnecessarily ambitious projects, particularly those that might actually do something useful for society.
+- **Behavioural science and organisational behaviour:** Why do perfectly sensible policies and strategies so often achieve absolutely nothing? And why do organisations keep writing more of them? I have a love-hate relationship with strategy documents. Mostly hate, but annoyingly, we do need them.
+
+### The bit I actually care about
+
+I'm much more interested in **what actually works** than what an organisation *says* it does.
+
+My background in behavioural science, particularly **Organisational Behaviour Management (OBM)** and performance management, has shaped how I look at technology, governance and organisational change.
+
+Policies, strategies, principles and frameworks are all well and good, but they're not particularly useful if nobody behaves any differently as a result.
+
+I'd rather figure out what people are actually doing, why they're doing it, what's reinforcing that behaviour and how we can make things work better. Ideally in ways we can observe, measure and improve, rather than just adding another policy to the pile.
+
+**Anyway, that's more or less what you'll find me messing around with here.** Some serious research, some practical tools, some experiments that probably shouldn't have taken as long as they did, and plenty of ideas that may or may not go anywhere.
 
 ## Things I like building
 
-I use GitHub partly for work and partly as a workshop.
+I use GitHub partly for work and partly as a personal workshop. I share some of the workshops and teaching materials I develop openly, and occasionally use GitHub as a collaborative platform during workshops, particularly with people who've never used it before. Trying to demystify the whole thing a bit. Feel free to fork, adapt and reuse anything I've made available under an open licence.
 
-You will find things involving:
+Most things here start with some variation of *"I wonder if we could..."* and then get progressively more complicated. Quite a lot of it is unfinished, some of it probably always will be. If you find something useful, help yourself (within the licence terms, of course).
 
-* AI agents and agentic workflows
-* Claude, Codex and other AI-assisted development tools; (lord forgive me but someone has to figure out how to use this stuff sensibly)
-* RAG, search and retrieval experiments
-* privacy and security tools; I like to review other peoples work and (humbly) suggest privacy improvements
-* local models and self-hosted setups; I have decent hardware for local stuff but not excellent, got some good friends I collab with on this stuff tho.
-* GDPR / AI governance reviews
-* research applications
-* weird side projects (I am a life long gamer so there is a bit of that)
-* occasional games and creative experiments when I get distracted (which is all the time)
+**"I'm not primarily a software engineer"** seems to be the disclaimer of the decade.
 
-Most things here start with some version of "I wonder if we could..." ...and then get progressively more complicated.. and apologies, but quite a bit of it is unfinished, feel free to nick any of it.
+And sure, I'm not. But I am a clever sausage. I know how to do research, ask questions, work through problems and figure things out. I approach development from a background in R&D, privacy, behavioural science and organisational implementation. I increasingly use AI-assisted development to build things that, not so long ago, would have remained an ambitious collection of boxes and arrows on a whiteboard. It's quite liberating, actually. Having an idea and being able to build a working prototype without spending six months learning an entirely new discipline is rather brilliant.
 
-"I'm not primarily a software engineer" - seems to be the statement of the decade. Sure I am not. But I am a clever sausage, I know how to do research and I can figure things out. I come at this from R&D, privacy, behavioural science and implementation. I increasingly use AI-assisted development to build the things I previously would have just drawn on a whiteboard. I am not ignorant to the ethics of all this - I apply dynamic threat modeling to both cybersecurity risks, ethics and IPR.
+That doesn't mean I'm oblivious to the ethical implications of all this. Quite the opposite. I try to apply **dynamic, context-sensitive threat modelling and risk assessment**, looking at cybersecurity, privacy, ethics and intellectual property rights (IPR) as projects develop, rather than treating them as boxes to tick at the end.
+
+I like experimenting, but I also think we ought to understand what we're experimenting *with*, what risks we're introducing and who might be affected.
+
+Anyway, have a rummage around. Some of it might even be useful.
 
 ## R&D Nordic
 
