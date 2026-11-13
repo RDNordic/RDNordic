@@ -3,3 +3,5 @@ AGENTS.md
 
 # Local review folders (patches, check results, notes). Never publish.
 review-*/
+session-handoff.md
+debug.log
