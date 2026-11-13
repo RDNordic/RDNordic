@@ -1,2 +1,5 @@
 CLAUDE.md
 AGENTS.md
+
+# Local review folders (patches, check results, notes). Never publish.
+review-*/
