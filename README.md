@@ -79,7 +79,6 @@ images/ and fonts/  Local assets
 style.css           Shared styles
 site.js             Progressive enhancements for detail pages
 tools/              Blog renderer and offline site validator
-website-offer/      Service-menu, module and intake working notes
 ```
 
 To preview locally, run this from the repository root:
