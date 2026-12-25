@@ -1702,7 +1702,8 @@ main.container { padding-top: 3rem; padding-bottom: 3rem; }
 .speaking-page { max-width: 1120px; }
 .speaking-intro { padding: 2rem 0 3rem; max-width: 46rem; }
 .speaking-page h1 { font-size: clamp(2.2rem, 5vw, 4rem); line-height: 1.15; letter-spacing: -0.04em; font-weight: 400; margin: 1.5rem 0; }
-.speaking-lede { font-size: 1.3rem; margin-bottom: 1rem; }
+.speaking-lede { font-size: 1.3rem; }
+.speaking-intro > p + p { margin-top: 1rem; }
 .speaking-page section { border-top: 1px solid var(--line); padding: 3rem 0; }
 .speaking-page section > p { max-width: 43rem; margin-bottom: 1rem; color: var(--ink-soft); }
 .speaking-page .work-row { margin-top: 1.5rem; }
@@ -1726,7 +1727,17 @@ main.container { padding-top: 3rem; padding-bottom: 3rem; }
   margin: clamp(2rem, 5vw, 4rem) auto;
   color: var(--ink);
   text-align: center;
-  font: normal clamp(1.55rem, 3vw, 2.4rem)/1.35 Georgia, serif;
+  font: normal clamp(1.55rem, 3vw, 2.4rem)/1.35 'Inter', sans-serif;
   text-wrap: balance;
 }
 .privacy-principle span { display: block; color: var(--brand); }
+
+@media (max-width: 768px) {
+  main.container.speaking-page,
+  main.container.py-8:not(.policy-page, .blog-page, .blog-post) { padding-inline: 1.25rem; }
+}
+@media (min-width: 769px) {
+  .office-hero { padding-block: 3rem; }
+  .office-hero h1 { margin-block: 1.5rem; }
+  .office-intro { margin: 1.25rem 0 0; }
+}
