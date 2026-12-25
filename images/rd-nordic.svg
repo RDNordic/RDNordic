@@ -1,16 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 116" fill="#cad4b7">
-<g transform="translate(50 0)">
-<path d="M-26 41V27a26 26 0 0 1 52 0v14l-8 6V27a18 18 0 0 0-36 0v20Z"/>
-<g fill="#dda4d3">
-<path d="M0 21Q-8 36 -3 57H3Q8 36 0 21Z"/>
-<path id="half" d="M5 57Q8 39 7 35Q11 29 18 25Q10 40 10 57Z M12 57Q13 44 18 37Q24 32 31 31Q20 40 17 58Z M19 58Q27 38 43 38Q30 46 24 59Z"/><use href="#half" transform="scale(-1 1)"/>
-</g>
-<mask id="scales" maskUnits="userSpaceOnUse" x="-50" y="0" width="100" height="120">
-<rect x="-50" width="100" height="120" fill="white"/>
-<g fill="none" stroke="black" stroke-width="1.65">
-<path d="M-9 57Q-9 64 0 69Q9 64 9 57 M-9 59Q-11 69 -30 73M9 59Q11 69 30 73 M-16 67Q-17 82 -33 84 M16 67Q17 82 33 84 M-19 77Q-15 91 -31 96M19 77Q15 91 31 96 M-17 88Q-13 98 0 101Q13 98 17 88M-10 97Q-11 105 -18 107M10 97Q11 105 18 107 M0 101V115"/>
-</g></mask>
-<path mask="url(#scales)" fill-rule="evenodd" d="M-23 62Q0 57 23 62Q44 96 0 114Q-44 96 -23 62Z M0 72a6 6 0 0 0-3 11l-3 13H6L3 83A6 6 0 0 0 0 72Z"/>
-</g>
-<text x="111" y="82" font-family="Georgia, 'Times New Roman', serif" font-size="68" font-weight="bold" fill="#f2ecdf" textLength="336" lengthAdjust="spacingAndGlyphs">R&amp;D Nordic</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 116" fill="#f5e8d5" font-family="Arial, Helvetica, sans-serif">
+<g transform="translate(-42 -13) scale(.15)"><path fill="#af83b4" d="M627 92Q602 149 596 180Q609 212 615 249H639Q645 212 658 180Q652 149 627 92Z"/><g id="side"><path fill="#af83b4" d="M509 120Q595 169 600 250L574 254Q548 217 509 120ZM434 171Q506 172 534 208L559 257Q537 266 525 252C498 225 475 187 434 171Z"/><path fill-rule="evenodd" d="M627 807C620 721 521 650 444 717C490 642 472 675 412 639Q376 616 328 632C397 588 415 579 308 499C380 515 363 516 369 462Q374 421 392 392C375 477 409 530 428 516L450 492C431 552 486 614 510 590L541 560C506 651 589 659 627 771ZM381 469Q386 538 420 598L409 605Q490 625 580 704C533 643 415 592 381 469Z"/><mask id="cuts" maskUnits="userSpaceOnUse" x="470" y="260" width="170" height="600"><rect x="470" y="260" width="170" height="600" fill="white"/><path fill="black" d="M561 282Q543 299 524 350L532 369L556 331Q553 312 561 282ZM511 350Q474 410 509 449Q515 422 529 398Q528 383 511 350ZM536 413C487 495 576 489 616 541C603 490 561 465 536 413Z"/></mask><g mask="url(#cuts)"><path d="M627 265Q591 265 551 273C549 287 525 306 516 336L511 324C452 410 482 470 560 513Q615 540 616 592L617 855H627V530Q612 496 584 463C565 440 618 385 627 385V374Q607 374 570 440Q541 405 539 386Q541 371 565 341Q586 369 593 395Q600 370 627 333V305Q616 330 593 361Q569 329 570 313L565 318Q569 288 581 273Q592 295 599 321Q606 295 627 269Z" fill-rule="evenodd"/></g></g>
+<use href="#side" transform="translate(1254 0) scale(-1 1)"/><path d="M626 540h2v315h-2zM619 481l4-21a11 11 0 1 1 8 0l4 21Z"/></g>
+<text x="119" y="74" font-size="44" letter-spacing="8.36" textLength="333" lengthAdjust="spacingAndGlyphs">R&amp;D NORDIC</text>
 </svg>
