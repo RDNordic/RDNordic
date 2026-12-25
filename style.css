@@ -1588,14 +1588,14 @@ a.post-tag:hover {
 
 /* First-pass research office direction. Legacy detail-page layouts remain above. */
 :root {
-  --ink: #e9e7e0;
-  --ink-soft: #b6b6ad;
-  --surface: #191c1b;
-  --surface-2: #222624;
-  --line: #424740;
-  --brand: #cad4b7;
-  --brand-2: #cad4b7;
-  --accent: #cad4b7;
+  --ink: #f5e8d5;
+  --ink-soft: #c5c5ca;
+  --surface: #0c1621;
+  --surface-2: #142231;
+  --line: #364352;
+  --brand: #d4add8;
+  --brand-2: #d4add8;
+  --accent: #d4add8;
 }
 html { scroll-behavior: auto; scroll-padding-top: 2rem; }
 body { background: var(--surface); }
@@ -1716,8 +1716,17 @@ main.container { padding-top: 3rem; padding-bottom: 3rem; }
 
 .office-values { border-top: 1px solid var(--line); margin-top: 2rem; padding-top: 2rem; }
 .office-values h3 { margin: 1.6rem 0 0.6rem; }
-.office-emblem { display: block; width: min(100%, 235px); height: auto; justify-self: center; align-self: center; }
+.office-emblem { display: block; width: min(100%, 310px); height: auto; justify-self: center; align-self: center; }
 @media (max-width: 768px) {
-  .office-emblem { width: 160px; }
+  .office-emblem { width: min(85%, 250px); }
   .office-values { gap: 1.6rem; }
 }
+
+#about .privacy-principle {
+  margin: clamp(2rem, 5vw, 4rem) auto;
+  color: var(--ink);
+  text-align: center;
+  font: normal clamp(1.55rem, 3vw, 2.4rem)/1.35 Georgia, serif;
+  text-wrap: balance;
+}
+.privacy-principle span { display: block; color: var(--brand); }
