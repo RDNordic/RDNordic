@@ -1687,7 +1687,7 @@ main.container { padding-top: 3rem; padding-bottom: 3rem; }
 .text-brand-blue, .text-blue-700 { color: var(--ink); }
 .text-gray-700 { color: var(--ink-soft); }
 
-/* Logo placement trial: intrinsic dimensions reserve space while the image loads. */
+/* Thistle wordmark: intrinsic dimensions reserve space while the image loads. */
 .nav-brand-image { display: block; width: 160px; height: auto; }
 .office-hero .office-brand-heading { line-height: 0; }
 .hero-brand-image { display: block; width: 540px; max-width: 100%; height: auto; }
@@ -1712,4 +1712,12 @@ main.container { padding-top: 3rem; padding-bottom: 3rem; }
  .navbar .logo { order: 0; margin-right: auto; }
  .language-links { order: 1; margin-left: auto; }
  .nav-links { order: 2; width: 100%; margin-left: 0; gap: 0.25rem 1.2rem; justify-content: flex-start; flex-wrap: wrap; }
+}
+
+.office-values { border-top: 1px solid var(--line); margin-top: 2rem; padding-top: 2rem; }
+.office-values h3 { margin: 1.6rem 0 0.6rem; }
+.office-emblem { display: block; width: min(100%, 235px); height: auto; justify-self: center; align-self: center; }
+@media (max-width: 768px) {
+  .office-emblem { width: 160px; }
+  .office-values { gap: 1.6rem; }
 }

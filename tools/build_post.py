@@ -349,7 +349,7 @@ def render_page(meta: dict, body_md: str) -> str:
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{html.escape(meta["title"])} | R&amp;D Nordic</title>
     <meta name="description" content="{html.escape(meta["description"])}">
-    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>🔬</text></svg>">
+    <link rel="icon" type="image/svg+xml" href="/images/thistle.svg">
     <meta http-equiv="Content-Security-Policy" content="{CSP}">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <meta http-equiv="Permissions-Policy" content="accelerometer=(), autoplay=(), camera=(), display-capture=(), geolocation=(), gyroscope=(), microphone=(), payment=(), usb=()">
@@ -362,7 +362,7 @@ def render_page(meta: dict, body_md: str) -> str:
     <a class="skip-link" href="#main">{'Skip to content' if lang == 'en' else 'Hopp til innhold'}</a>
     <header class="site-header">
         <nav class="navbar container" aria-label="{'Main navigation' if lang == 'en' else 'Hovedmeny'}">
-            <a class="logo" href="{s['home_root']}#hero"><img class="nav-brand-image" src="/images/logo-2026-metallic-matched.png" alt="R&amp;D Nordic" width="2114" height="744" decoding="async"></a>
+            <a class="logo" href="{s['home_root']}#hero"><img class="nav-brand-image" src="/images/rd-nordic.svg" alt="R&amp;D Nordic" width="450" height="116" decoding="async"></a>
 
             <ul class="nav-links">{nav}
             </ul>
