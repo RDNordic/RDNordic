@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 312" fill="#cad4b7">
+<g stroke="#cad4b7" stroke-width="2" fill="none">
+<path d="M90 24Q6 42 6 130V300H214V130Q214 42 130 24"/>
+<circle cx="110" cy="23" r="20"/>
+</g>
+<g fill="#dda4d3"><path transform="rotate(-100 110 136)" d="M109 64L110 41L111 64Z"/><path transform="rotate(-90 110 136)" d="M109 64L110 41L111 64Z"/><path transform="rotate(-80 110 136)" d="M109 64L110 41L111 64Z"/><path transform="rotate(-70 110 136)" d="M109 64L110 41L111 64Z"/><path transform="rotate(-60 110 136)" d="M109 64L110 41L111 64Z"/><path transform="rotate(-50 110 136)" d="M109 64L110 41L111 64Z"/><path transform="rotate(-40 110 136)" d="M109 64L110 41L111 64Z"/><path transform="rotate(40 110 136)" d="M109 64L110 41L111 64Z"/><path transform="rotate(50 110 136)" d="M109 64L110 41L111 64Z"/><path transform="rotate(60 110 136)" d="M109 64L110 41L111 64Z"/><path transform="rotate(70 110 136)" d="M109 64L110 41L111 64Z"/><path transform="rotate(80 110 136)" d="M109 64L110 41L111 64Z"/><path transform="rotate(90 110 136)" d="M109 64L110 41L111 64Z"/><path transform="rotate(100 110 136)" d="M109 64L110 41L111 64Z"/></g>
+<g transform="translate(110 0)">
+
+<path d="M-3 186H3V248H-3Z"/>
+<path id="leaf" d="M0 247Q-29 215 -60 235Q-57 223 -82 226Q-68 212 -94 200Q-60 205 -64 186Q-40 213 -33 198Q-28 222 0 240Q-16 220 -64 209Q-28 221 0 248Z"/>
+<use href="#leaf" transform="scale(-1 1)"/>
+</g>
+<g transform="translate(48 51) scale(1.24)"><g transform="translate(50 0)">
+<path d="M-26 41V27a26 26 0 0 1 52 0v14l-8 6V27a18 18 0 0 0-36 0v20Z"/>
+<g fill="#dda4d3">
+<path d="M0 21Q-8 36 -3 57H3Q8 36 0 21Z"/>
+<path id="half" d="M5 57Q8 39 7 35Q11 29 18 25Q10 40 10 57Z M12 57Q13 44 18 37Q24 32 31 31Q20 40 17 58Z M19 58Q27 38 43 38Q30 46 24 59Z"/><use href="#half" transform="scale(-1 1)"/>
+</g>
+<mask id="scales" maskUnits="userSpaceOnUse" x="-50" y="0" width="100" height="120">
+<rect x="-50" width="100" height="120" fill="white"/>
+<g fill="none" stroke="black" stroke-width="1.65">
+<path d="M-9 57Q-9 64 0 69Q9 64 9 57 M-9 59Q-11 69 -30 73M9 59Q11 69 30 73 M-16 67Q-17 82 -33 84 M16 67Q17 82 33 84 M-19 77Q-15 91 -31 96M19 77Q15 91 31 96 M-17 88Q-13 98 0 101Q13 98 17 88M-10 97Q-11 105 -18 107M10 97Q11 105 18 107 M0 101V115"/>
+</g></mask>
+<path mask="url(#scales)" fill-rule="evenodd" d="M-23 62Q0 57 23 62Q44 96 0 114Q-44 96 -23 62Z M0 72a6 6 0 0 0-3 11l-3 13H6L3 83A6 6 0 0 0 0 72Z"/>
+</g></g>
+<path d="M17 255Q110 240 203 255V288Q110 275 17 288Z" fill="none" stroke="#cad4b7" stroke-width="1.6"/>
+<g font-family="Georgia, 'Times New Roman', serif" text-anchor="middle" font-weight="bold" fill="#f2ecdf">
+<text x="110" y="29" font-size="18">XII</text>
+<text x="110" y="270" font-size="13" textLength="168" lengthAdjust="spacingAndGlyphs">PAX VITAE PRIVATAE</text>
+</g>
+</svg>
